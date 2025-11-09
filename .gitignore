@@ -1,0 +1,13 @@
+build/
+.out/
+*.obj
+*.pdb
+*.ipch
+*.tlog
+*.log
+*.vcxproj*
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+win-top.exe
